@@ -2,7 +2,7 @@
 %global debug_package %{nil}
 
 Name:           gittrellis
-Version:        0.3.0
+Version:        0.5.0
 Release:        1%{?dist}
 Summary:        Native Git GUI client for Linux (alpha)
 
@@ -70,6 +70,9 @@ update-desktop-database %{_datadir}/applications &>/dev/null || :
 %{_datadir}/icons/hicolor/scalable/apps/%{app_id}.svg
 
 %changelog
+* Tue Dec 01 2026 GitTrellis contributors <maintainers@example.invalid> - 0.5.0-1
+- Publish GitTrellis 0.5.0 alpha for Fedora 45
+
 * Wed Nov 25 2026 GitTrellis contributors <maintainers@example.invalid> - 0.3.0-1
 - Publish the first GitHub alpha for Fedora 45
 

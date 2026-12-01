@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-01 (alpha)
+
 ### Changed
 
 - Move branch management into the header branch menu and branch comparison
@@ -159,4 +161,5 @@ settings now live in `~/.config/gittrellis` and logs in
 - Fedora RPM spec, vendoring script and Flatpak manifest, desktop entry,
   AppStream metadata and application icon.
 
+[0.5.0]: https://github.com/RaviTex/GitTrellis/releases/tag/v0.5.0
 [0.3.0]: https://github.com/RaviTex/GitTrellis/releases/tag/v0.3.0

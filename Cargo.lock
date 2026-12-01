@@ -342,7 +342,7 @@ dependencies = [
 
 [[package]]
 name = "gittrellis"
-version = "0.3.0"
+version = "0.5.0"
 dependencies = [
  "async-channel",
  "chrono",

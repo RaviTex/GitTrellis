@@ -32,6 +32,13 @@
   </developer>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="0.5.0" date="2026-12-01" type="development">
+      <description>
+        <p>Moves branch management into the header branch menu and branch
+        comparison into History, with drag-and-drop branch integration. Fixes
+        Compare Commits and branch integration checks.</p>
+      </description>
+    </release>
     <release version="0.3.0" date="2026-11-25" type="development">
       <description>
         <p>Adds drag-and-drop branch integration, context menus for file changes
